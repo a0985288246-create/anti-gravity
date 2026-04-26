@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Neon Snake</h1>
+            <div class="score-board">
+                <div class="score-box">
+                    <span>SCORE</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span>HIGH SCORE</span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        </header>
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="game-over-screen" class="hidden overlay">
+                <h2>GAME OVER</h2>
+                <button id="restart-btn">PLAY AGAIN</button>
+            </div>
+            <div id="start-screen" class="overlay">
+                <h2>NEON SNAKE</h2>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+        <div class="controls" id="mobile-controls">
+            <button class="ctrl-btn" id="up-btn">▲</button>
+            <div class="row">
+                <button class="ctrl-btn" id="left-btn">◀</button>
+                <button class="ctrl-btn" id="down-btn">▼</button>
+                <button class="ctrl-btn" id="right-btn">▶</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
